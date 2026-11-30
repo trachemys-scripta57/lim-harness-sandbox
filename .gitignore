@@ -1,20 +1,21 @@
-# Gradle
+# Gradle & Build outputs
 .gradle/
 build/
 **/build/
+**/.gradle/
 !gradle/wrapper/gradle-wrapper.jar
 
 # IntelliJ IDEA
 .idea/
+**/.idea/
 *.iml
+**/*.iml
 *.iws
 *.ipr
 out/
 
-# Local Environment & User Files
-.env
-*.log
-
-# OS generated files
+# OS and Local environment
 .DS_Store
 Thumbs.db
+*.log
+.env

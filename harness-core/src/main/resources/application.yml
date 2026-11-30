@@ -1,0 +1,10 @@
+harness:
+  ollama:
+    baseUrl: "http://localhost:11434"
+    modelName: "qwen2.5:3b"
+    timeoutSeconds: 60
+  gemini:
+    apiKey: "${GEMINI_API_KEY:}"
+    modelName: "gemini-3.8-flash"
+  judge:
+    enabled: false

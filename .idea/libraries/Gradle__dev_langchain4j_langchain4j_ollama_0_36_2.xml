@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="Gradle: dev.langchain4j:langchain4j-ollama:0.36.2" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="dev.langchain4j" artifactId="langchain4j-ollama" version="0.36.2" />
+    <CLASSES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/dev.langchain4j/langchain4j-ollama/0.36.2/b11f3eae978a08857552d5b8ce6818ff907e2ad2/langchain4j-ollama-0.36.2.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

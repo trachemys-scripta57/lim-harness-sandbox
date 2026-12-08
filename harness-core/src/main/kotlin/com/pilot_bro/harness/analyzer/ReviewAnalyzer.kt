@@ -1,4 +1,4 @@
-package com.pilot_bro.com.pilot_bro.harness.analyzer
+package com.pilot_bro.harness.analyzer
 
 import dev.langchain4j.service.SystemMessage
 import dev.langchain4j.service.UserMessage

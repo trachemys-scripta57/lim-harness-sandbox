@@ -1,4 +1,4 @@
-package com.pilot_bro.com.pilot_bro.harness.judge
+package com.pilot_bro.harness.judge
 
 import dev.langchain4j.service.SystemMessage
 import dev.langchain4j.service.UserMessage

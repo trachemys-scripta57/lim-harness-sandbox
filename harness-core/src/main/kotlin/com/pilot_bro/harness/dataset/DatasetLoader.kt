@@ -1,4 +1,4 @@
-package com.pilot_bro.com.pilot_bro.harness.dataset
+package com.pilot_bro.harness.dataset
 
 import com.fasterxml.jackson.module.kotlin.jacksonObjectMapper
 import com.fasterxml.jackson.module.kotlin.readValue

@@ -1,12 +1,12 @@
 package com.pilot_bro.harness
 
-import com.pilot_bro.com.pilot_bro.harness.analyzer.ReviewAnalyzer
-import com.pilot_bro.com.pilot_bro.harness.dataset.DatasetLoader
-import com.pilot_bro.com.pilot_bro.harness.judge.CachedSummaryJudge
-import com.pilot_bro.com.pilot_bro.harness.judge.SummaryJudge
-import com.pilot_bro.com.pilot_bro.harness.model.HarnessModelFactory
-import com.pilot_bro.com.pilot_bro.harness.report.ReportPrinter
-import com.pilot_bro.com.pilot_bro.harness.report.TestResult
+import com.pilot_bro.harness.judge.CachedSummaryJudge
+import com.pilot_bro.harness.model.HarnessModelFactory
+import com.pilot_bro.harness.analyzer.ReviewAnalyzer
+import com.pilot_bro.harness.dataset.DatasetLoader
+import com.pilot_bro.harness.judge.SummaryJudge
+import com.pilot_bro.harness.report.ReportPrinter
+import com.pilot_bro.harness.report.TestResult
 import dev.langchain4j.service.AiServices
 import org.junit.jupiter.api.Test
 

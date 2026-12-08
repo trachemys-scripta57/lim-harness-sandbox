@@ -1,6 +1,6 @@
-package com.pilot_bro.com.pilot_bro.harness.report
+package com.pilot_bro.harness.report
 
-import com.pilot_bro.com.pilot_bro.harness.dataset.TestCase
+import com.pilot_bro.harness.dataset.TestCase
 
 data class TestResult(
     val testCase: TestCase,

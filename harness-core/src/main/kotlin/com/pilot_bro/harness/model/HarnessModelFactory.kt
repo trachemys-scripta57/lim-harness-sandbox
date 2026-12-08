@@ -1,6 +1,6 @@
-package com.pilot_bro.com.pilot_bro.harness.model
+package com.pilot_bro.harness.model
 
-import com.pilot_bro.com.pilot_bro.harness.config.ConfigLoader
+import com.pilot_bro.harness.config.ConfigLoader
 import dev.langchain4j.model.chat.request.ResponseFormat
 import dev.langchain4j.model.googleai.GoogleAiGeminiChatModel
 import dev.langchain4j.model.ollama.OllamaChatModel

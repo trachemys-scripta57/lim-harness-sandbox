@@ -1,4 +1,4 @@
-package com.pilot_bro.com.pilot_bro.harness.report
+package com.pilot_bro.harness.report
 
 object ReportPrinter {
 

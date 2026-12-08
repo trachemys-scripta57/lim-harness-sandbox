@@ -1,4 +1,4 @@
-package com.pilot_bro.com.pilot_bro.harness.analyzer
+package com.pilot_bro.harness.analyzer
 
 data class ReviewAnalysis(
     val sentiment: String,
